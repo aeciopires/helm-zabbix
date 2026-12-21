@@ -3,6 +3,34 @@ entries:
   zabbix:
   - apiVersion: v2
     appVersion: 8.0.0
+    created: "2026-12-21T18:32:49.720768483Z"
+    description: Zabbix is a mature and effortless enterprise-class open source monitoring
+      solution for network monitoring and application monitoring of millions of metrics.
+    digest: f7311f17c5dff63b03aff2b97373ef8fee9cdd012a267614b22718823a8739d4
+    home: https://www.zabbix.com
+    icon: https://assets.zabbix.com/img/logo/zabbix_logo_500x131.png
+    keywords:
+    - zabbix
+    - monitoring
+    - metrics
+    - kubernetes
+    - helm
+    kubeVersion: '>=1.34.0-0'
+    maintainers:
+    - email: aeciopires@yahoo.com.br
+      name: Aecio Pires
+      url: https://github.com/aeciopires
+    - email: christian.anton@inqbeo.de
+      name: Christian Anton
+      url: https://inqbeo.de
+    name: zabbix
+    sources:
+    - https://github.com/zabbix-community/helm-zabbix
+    urls:
+    - https://github.com/aeciopires/helm-zabbix/releases/download/zabbix-8.0.2/zabbix-8.0.2.tgz
+    version: 8.0.2
+  - apiVersion: v2
+    appVersion: 8.0.0
     created: "2026-11-07T20:23:38.312595883Z"
     description: Zabbix is a mature and effortless enterprise-class open source monitoring
       solution for network monitoring and application monitoring of millions of metrics.
@@ -1002,4 +1030,4 @@ entries:
     urls:
     - https://github.com/aeciopires/helm-zabbix/releases/download/zabbix-3.2.2/zabbix-3.2.2.tgz
     version: 3.2.2
-generated: "2026-11-07T20:23:38.312797213Z"
+generated: "2026-12-21T18:32:49.720937224Z"
